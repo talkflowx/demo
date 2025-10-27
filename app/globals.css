@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+body { @apply bg-gray-50 text-gray-900; }
+.container { @apply max-w-7xl mx-auto px-4; }
+.header-btn { @apply h-10 w-10 grid place-items-center rounded-xl border border-gray-300 bg-white; }
+.input { @apply h-10 px-3 rounded-xl border border-gray-300 bg-white outline-none; }
+.card { @apply bg-white rounded-2xl shadow-sm border border-gray-200; }
